@@ -18,6 +18,7 @@ A hands-on, notebook-based open course taking learners from NumPy and Matplotlib
 | [4. MLP & Backpropagation](Chapter04_MLP_and_Backpropagation.ipynb) | Solving XOR with a 2-layer NumPy neural network |
 | [5. CNN Image Classification](Chapter05_CNN_Image_Classification.ipynb) | Compact PyTorch nn.Module CNN & shape verification |
 | [6. Transfer Learning](Chapter06_Transfer_Learning.ipynb) | Freezing ResNet-18 backbone & replacing head |
+| [7. Regularization & Checkpointing](Chapter07_Regularization_and_Checkpointing.ipynb) | BatchNorm, Dropout, weight decay, state_dict save/load |
 
 ## Running the notebooks
 
@@ -31,6 +32,7 @@ A hands-on, notebook-based open course taking learners from NumPy and Matplotlib
 | 4. MLP & Backpropagation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-deep-learning/blob/main/Chapter04_MLP_and_Backpropagation.ipynb) |
 | 5. CNN Image Classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-deep-learning/blob/main/Chapter05_CNN_Image_Classification.ipynb) |
 | 6. Transfer Learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-deep-learning/blob/main/Chapter06_Transfer_Learning.ipynb) |
+| 7. Regularization & Checkpointing | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-deep-learning/blob/main/Chapter07_Regularization_and_Checkpointing.ipynb) |
 
 Local execution is also supported:
 
