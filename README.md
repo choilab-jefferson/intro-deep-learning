@@ -6,7 +6,6 @@ NumPy, PyTorch tensors, autograd, gradient descent, MLPs, CNNs, transfer learnin
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/deep-learning/#lecture-notes](https://qradiomics.com/courses/deep-learning/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 640 (Fall 2021)*
 
 
 ### Module 1: Tensors & Optimization
